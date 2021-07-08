@@ -9,7 +9,7 @@ ICC compresses using a four stage process:
 
 1. Preprocessing
 2. Shape recognition
-3. Character encoding
-4. Lempel-Ziv 77 compression
+3. Flattening
+4. Character encoding 
 
 Each of these stages ensures that the final length of the character string is minimised, while the original resolution is maintained.
