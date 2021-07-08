@@ -2,6 +2,7 @@
 It is often not possible to send images over messaging applications. A workaround is to use pgm to send pixels as numeric values, but the lack of compression and wastefulness of character encoding with only the alphabet ```[0-9]``` means that the resulting string length of the encoded image is extremely large, as each pixel takes 1 byte.
 
 # High-Level Overview
+
 ICC compresses using a four stage process:
 1. Preprocessing
 2. Shape recognition
