@@ -4,6 +4,9 @@ It is often not possible to send images over messaging applications. A workaroun
 # High-Level Overview
 
 ICC compresses using a four stage process:
+
+![A flow chart showing the four-stage process ICC uses to character-compress images](https://github.com/isaacy2012/ImageCharacterCompressor/blob/main/wiki/images/ICC_flow_diagram.png)
+
 1. Preprocessing
 2. Shape recognition
 3. Character encoding
